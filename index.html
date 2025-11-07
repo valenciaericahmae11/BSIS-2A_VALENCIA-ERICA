@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Enrollment System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #e0f2f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+    }
+    h2 {
+      color: #00796b;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    button {
+      background-color: #00796b;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #004d40;
+    }
+    .link {
+      color: #00796b;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+    #dashboard {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="container" id="loginContainer">
+    <h2>Enrollment Login</h2>
+    <input type="text" id="loginUsername" placeholder="Student ID or Username" />
+    <input type="password" id="loginPassword" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p>Don't have an account? <span class="link" onclick="showRegister()">Register here</span></p>
+  </div>
+
+  <div class="container" id="registerContainer" style="display:none;">
+    <h2>Student Registration</h2>
+    <input type="text" id="regUsername" placeholder="Create Username or Student ID" />
+    <input type="password" id="regPassword" placeholder="Create Password" />
+    <button onclick="register()">Register</button>
+    <p>Already registered? <span class="link" onclick="showLogin()">Login here</span></p>
+  </div>
+
+
+  <div class="container" id="dashboard">
+    <h2>Welcome to Online Enrollment 🎓</h2>
+    <p id="welcomeUser"></p>
+    <a class="link" href="Form.html">Go to Form</a>
+  </div>
+
+  <script>
+    function showRegister() {
+      document.getElementById("loginContainer").style.display = "none";
+      document.getElementById("registerContainer").style.display = "block";
+    }
+
+    function showLogin() {
+      document.getElementById("registerContainer").style.display = "none";
+      document.getElementById("loginContainer").style.display = "block";
+    }
+
+    function register() {
+      let username = document.getElementById("regUsername").value;
+      let password = document.getElementById("regPassword").value;
+
+      if (username === "" || password === "") {
+        alert("Please fill in all fields!");
+        return;
+      }
+
+      if (localStorage.getItem(username)) {
+        alert("Username already exists!");
+      } else {
+        localStorage.setItem(username, password);
+        alert("Registration successful! You can now log in.");
+        showLogin();
+      }
+    }
+
+    function login() {
+      let username = document.getElementById("loginUsername").value;
+      let password = document.getElementById("loginPassword").value;
+      let storedPassword = localStorage.getItem(username);
+
+      if (!storedPassword) {
+        alert("User not found!");
+      } else if (storedPassword !== password) {
+        alert("Incorrect password!");
+      } else {
+        document.getElementById("loginContainer").style.display = "none";
+        document.getElementById("dashboard").style.display = "block";
+        document.getElementById("welcomeUser").innerText = "Hello, " + username + "! You're now logged into the enrollment system.";
+      }
+    }
+
+    function logout() {
+      document.getElementById("dashboard").style.display = "none";
+      showLogin();
+    }
+  </script>
+</body>
+</html>

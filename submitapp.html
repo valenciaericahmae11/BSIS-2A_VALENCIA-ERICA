@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Enrollment Application</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #74ABE2, #5563DE);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      width: 450px;
+      max-width: 90%;
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+      font-weight: 700;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #444;
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      transition: all 0.2s ease;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: #5563DE;
+      box-shadow: 0 0 6px rgba(85, 99, 222, 0.4);
+      outline: none;
+    }
+
+    textarea {
+      resize: none;
+      height: 80px;
+    }
+
+    button {
+      width: 100%;
+      background: linear-gradient(135deg, #5563DE, #74ABE2);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #4050c2, #5b9de5);
+      transform: scale(1.03);
+    }
+
+    .note {
+      text-align: center;
+      color: #666;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>📄 Submit Enrollment Application</h2>
+    <form action="#" method="post">
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="contact">Contact Number</label>
+      <input type="tel" id="contact" name="contact" placeholder="09XXXXXXXXX" required>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" placeholder="Enter your complete address" required></textarea>
+
+      <label for="course">Select Course</label>
+      <select id="course" name="course" required>
+        <option value="">-- Choose Your Course --</option>
+        <option value="BSIT">BS in Information Technology</option>
+        <option value="BSCS">BS in Computer Science</option>
+        <option value="BSBA">BS in Business Administration</option>
+        <option value="BSED">Bachelor of Secondary Education</option>
+        <option value="BSN">BS in Nursing</option>
+      </select>
+
+      <label for="yearLevel">Year Level</label>
+      <select id="yearLevel" name="yearLevel" required>
+        <option value="">-- Select Year Level --</option>
+        <option value="1st">1st Year</option>
+        <option value="2nd">2nd Year</option>
+        <option value="3rd">3rd Year</option>
+        <option value="4th">4th Year</option>
+      </select>
+
+      <button type="submit">Submit Application</button>
+    </form>
+
+    <p class="note">Once submitted, please wait for admin approval. You will be notified via email or SMS.</p>
+    <a class="link" href="logout.html">Log out</a>
+  </div>
+</body>
+</html

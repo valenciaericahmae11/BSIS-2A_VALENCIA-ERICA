@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Online Enrollment</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5563DE, #74ABE2);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 10px 20px;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background: #5563DE;
+      color: #fff;
+    }
+
+    .logout {
+      background-color: #e74c3c;
+      color: white !important;
+    }
+
+    main {
+      flex: 1;
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+      text-align: left;
+    }
+
+    th {
+      background: #5563DE;
+      color: white;
+    }
+
+    tr:hover {
+      background-color: #f1f5ff;
+    }
+
+    .action-btn {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .approve {
+      background-color: #27ae60;
+      color: white;
+    }
+
+    .reject {
+      background-color: #e74c3c;
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #5563DE;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard - Online Enrollment</h1>
+    <p>Manage student applications and enrollment status</p>
+  </header>
+
+  <nav>
+    <a href="#">Dashboard</a>
+    <a href="#">Pending Applications</a>
+    <a href="#">Approved Students</a>
+    <a href="#">Payments</a>
+    <a href="#" class="logout">Logout</a>
+  </nav>
+
+  <main>
+    <h2>📋 Pending Enrollment Applications</h2>
+    <table>
+      <tr>
+        <th>Student Name</th>
+        <th>Course</th>
+        <th>Date Submitted</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+      <tr>
+        <td>Maria Dela Cruz</td>
+        <td>BS in Information Technology</td>
+        <td>Nov 7, 2025</td>
+        <td>Pending</td>
+        <td>
+          <button class="action-btn approve">Approve</button>
+          <button class="action-btn reject">Reject</button>
+        </td>
+      </tr>
+      <tr>
+        <td>Juan Santos</td>
+        <td>BS in Computer Science</td>
+        <td>Nov 7, 2025</td>
+        <td>Pending</td>
+        <td>
+          <button class="action-btn approve">Approve</button>
+          <button class="action-btn reject">Reject</button>
+        </td>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    &copy; 2025 Online Enrollment System | Admin Page
+  </footer>
+</body>
+</html>

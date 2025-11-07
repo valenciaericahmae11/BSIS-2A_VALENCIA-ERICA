@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Enrollment Form</title>
+  <style>
+    body {
+
+      font-family: Arial, sans-serif;
+      background-image: url('sky.jpg');
+      background-size: cover;        
+      background-position: center;   
+      background-repeat: no-repeat;  
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .form-container {
+      background-image: url('jhgyjg.webp'); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      width: 400px;
+      color: white; 
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-container::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.5); 
+      border-radius: 15px;
+      z-index: 1;
+    }
+
+    form, h2, label, input, select, textarea, button {
+      position: relative;
+      z-index: 2; 
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      border: none;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Enrollment Form</h2>
+    <form action="#" method="post">
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" required>
+     
+      <label for="age">Age:</label>
+      <input type="text" id="age" name="age" required>
+
+      <label for="gender">Gender:</label>
+      <input type="text" id="gender" name="gender" required>
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Contact Number:</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="course">Select Course:</label>
+      <select id="course" name="course" required>
+        <option value="">-- Choose Course --</option>
+        <option value="BSIT">BS Information Technology</option>
+        <option value="BSOM">BS Office Management</option>
+        <option value="BSED">BS Education</option>
+        <option value="BSBA">BS Business Administration</option>
+        <option value="BSTM">BS Tourism Management</option>
+      </select>
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+  
+      <button type="submit">Submit Enrollment</button>
+      <a class="link" href="admissions requirements.html">Go to addmission</a>
+     </form>
+
+  </div>
+
+</body>
+</html>

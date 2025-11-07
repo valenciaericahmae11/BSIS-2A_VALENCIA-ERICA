@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    h1 {
+      color: #1e3a8a;
+    }
+    button {
+      padding: 10px 20px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    button:hover {
+      background: #1e40af;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome, Student!</h1>
+  <p>You are now logged in to the system.</p>
+  <button id="logoutBtn">Log Out</button>
+  <div>
+   <a class="link" href="registrar.html">registrar</a>
+   </div>
+
+  <script>
+    document.getElementById("logoutBtn").addEventListener("click", function() {
+      alert("You have been logged out!");
+      
+      window.location.href = "login.html"; 
+    });
+  </script>
+
+</body>
+</html>
